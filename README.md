@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/418c259b-1422-46bd-91a4-6ec7fc8efa32
+**URL**: https://suvit-portfolio.onrender.com/
 
 ## How can I edit this code?
 
@@ -10,7 +10,7 @@ There are several ways of editing your application.
 
 **Use Portfolio**
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/418c259b-1422-46bd-91a4-6ec7fc8efa32) and start prompting.
+Simply visit the [My Code](https://suvit-portfolio.onrender.com/) and start prompting.
 
 Changes made via code will be committed automatically to this repo.
 
